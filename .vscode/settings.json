@@ -1,0 +1,11 @@
+{
+  "editor.formatOnSave": false,
+  "editor.defaultFormatter": null,
+  "html.format.enable": false,
+  "files.exclude": {
+    "**/.git": false
+  },
+  "[html]": {
+    "editor.formatOnSave": false
+  }
+}
